@@ -17,5 +17,15 @@
   },
   "observability": {
     "enabled": true
+  },
+  "vars": {
+    "BLUESKY": "appinn.bsky.social",
+    "CHANNEL": "appinnfeed",
+    "ENABLE_EXPERIMENTAL_COREPACK": "1",
+    "MASTODON": "m.cmx.im/@appinn",
+    "NAVS": "小众软件,https://www.appinn.com/;频道,https://t.me/appinnfeed/;论坛,https://meta.appinn.net;",
+    "RSS_BEAUTIFY": "true",
+    "TELEGRAM": "appinn",
+    "TWITTER": "appinn"
   }
 }
